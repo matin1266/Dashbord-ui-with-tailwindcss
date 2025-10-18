@@ -1,7 +1,7 @@
 const sidebar = document.getElementById('mobile-sidebar');
-const menuButton = document.getElementById('ali');
-const closeButton = document.getElementById('matin');
-const mainContent = document.getElementById('reza');
+const menuButton = document.getElementById('menu');
+const closeButton = document.getElementById('close-btn');
+const mainContent = document.getElementById('main-page');
 
 if (sidebar && menuButton && closeButton && mainContent) {
   menuButton.addEventListener('click', () => {
